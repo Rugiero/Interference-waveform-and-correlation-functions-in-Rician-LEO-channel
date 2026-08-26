@@ -1,7 +1,8 @@
 function [AEAsLOS AEAsRICE AWNtotalsLOS AWNtotalsRICE refs] ...
 	 = plotautocovarianceandAWNandAEA()
   ## Simulate and plot the total interference average envelope amplitude
-  ## (AEA) and the corresponding interference waveform as the LEO BS moves. Requires the 
+  ## (AEA) and the corresponding interference waveform as the LEO BS moves. Furthermore, 
+  ## an autocovariance estimate is embedded in the code. Requires the 
   ## Octave  signal  processing and statistics packages:
   ## https://packages.octave.org
   ## Output:
